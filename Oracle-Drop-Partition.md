@@ -1,6 +1,6 @@
 **# Oracle Drop Partition**
 
-_ ALTER TABLE DROP PARTITION _
+**ALTER TABLE DROP PARTITION**
 allows you to drop a partition and its data. 
 If you would like to drop the partition but keep its data in the table, 
 the Oracle partition must be merged into one of the adjacent partitions.
